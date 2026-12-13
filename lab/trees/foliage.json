@@ -1,0 +1,56 @@
+[
+ {
+  "name": "oak",
+  "height": 7.000111103057861,
+  "bark_triangles": 38266,
+  "source_triangles": 93468,
+  "crown": [
+   0.039,
+   2.911,
+   0.023
+  ],
+  "crown_radius": 2.4917420021242167,
+  "anchors": 26463,
+  "variants": {
+   "B1": 1500,
+   "B2": 3200,
+   "C": 7000
+  }
+ },
+ {
+  "name": "hornbeam",
+  "height": 7.000155448913574,
+  "bark_triangles": 7066,
+  "source_triangles": 82300,
+  "crown": [
+   0.399,
+   3.376,
+   -0.022
+  ],
+  "crown_radius": 1.9644203959286086,
+  "anchors": 49724,
+  "variants": {
+   "B1": 1500,
+   "B2": 3200,
+   "C": 7000
+  }
+ },
+ {
+  "name": "maple",
+  "height": 7.000201225280762,
+  "bark_triangles": 26464,
+  "source_triangles": 81188,
+  "crown": [
+   0.016,
+   3.524,
+   0.266
+  ],
+  "crown_radius": 2.4160006096326407,
+  "anchors": 32973,
+  "variants": {
+   "B1": 1500,
+   "B2": 3200,
+   "C": 7000
+  }
+ }
+]
